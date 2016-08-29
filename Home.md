@@ -16,7 +16,7 @@ The purpose of this project is to show how developers can hook up to DNN System 
 * Tab
 * User
 
-* How this sample DLL was created?
+## How this sample DLL was created?
 * Create a New C# Class Library Project
 * Add nuget reference to DotNetNuke.Core
 * Add reference to System.ComponentModel.Composition
